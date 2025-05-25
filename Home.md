@@ -18,6 +18,7 @@ PostgreSQL
 Almacenamiento y consulta de la tabla de promociones
 
 3. Descripción del dataset usado
+
 3.1 Ventas (ventas.csv)
 fecha: Fecha de la venta (formato YYYY-MM-DD).
 
