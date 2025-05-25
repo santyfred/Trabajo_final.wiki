@@ -46,6 +46,7 @@ discount_pct: Porcentaje de descuento aplicado.
 region: Región geográfica donde se activó la promoción.
 
 4. Descripción de los pasos realizados en el proyecto
+
 Extracción de datos
 
 Exportación de la tabla promociones a CSV mediante \copy.
@@ -79,6 +80,7 @@ Boxplots por día de la semana y por tipo de promo.
 Barras de ventas totales por región y comparación promo vs. no promo.
 
 4.1 Breve descripción de las visualizaciones generadas
+
 Ventas diarias totales: Línea con ticks espaciados y fechas formateadas para evitar solapamientos.
 
 Boxplot Día de la semana: Comparación de la distribución de ventas según el día (Lun–Dom).
@@ -90,6 +92,7 @@ Ventas por región: Gráfico de barras que muestra las ventas totales en cada zo
 Promo vs No promo por región: Barras agrupadas que comparan volumen vendido con y sin campaña en cada región.
 
 5. Conclusiones
+
 Las promociones en este caso no tienen efecto positivo en el volumen de ventas, pero su impacto varía según el tipo y la región.
 
 La estacionalidad semanal y las características del canal aportan valor explicativo, aunque la correlación lineal es moderada.
